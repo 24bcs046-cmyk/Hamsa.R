@@ -1,0 +1,15 @@
+:root{ --accent:#2563eb; --bg:#f5f7fb; font-family:Inter,Arial,Helvetica,sans-serif; }
+
+body{ background:var(--bg); margin:0; padding:36px; display:flex; align-items:center; justify-content:center; min-height:100vh; }
+
+.card{ width:100%; max-width:420px; background:#fff; padding:20px; border-radius:10px; box-shadow:0 10px 30px rgba(2,6,23,0.06); }
+
+h2{ margin:0 0 10px; font-size:1.2rem; }
+
+label{ display:block; margin-bottom:10px; font-size:13px; color:#111827; }
+
+input{ width:100%; padding:10px; border-radius:8px; border:1px solid #e6e9ef; box-sizing:border-box; }
+
+.btn{ background:var(--accent); color:#fff; padding:10px; border-radius:8px; border:0; width:100%; font-weight:600; cursor:pointer; }
+
+@media (max-width:480px){ body{ padding:18px } .card{ padding:16px } }
